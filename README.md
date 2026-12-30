@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://jose-glez.vercel.app/?lang=en"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/joseglezherrera/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="https://jose-glez.vercel.app/cv-jose-carlos-gonzalez.pdf"><img src="https://img.shields.io/badge/CV-PDF-444C56?style=for-the-badge" alt="CV (PDF)"/></a>
+  <a href="https://jose-glez.vercel.app/cv-jose-carlos-gonzalez-en.pdf"><img src="https://img.shields.io/badge/CV-PDF-444C56?style=for-the-badge" alt="CV (PDF)"/></a>
   <a href="mailto:jose.gonzalezh@protonmail.com"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
 </p>
 
