@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jose-glez.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://jose-glez.vercel.app/?lang=en"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/joseglezherrera/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://jose-glez.vercel.app/cv-jose-carlos-gonzalez.pdf"><img src="https://img.shields.io/badge/CV-PDF-444C56?style=for-the-badge" alt="CV (PDF)"/></a>
   <a href="mailto:jose.gonzalezh@protonmail.com"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
@@ -59,7 +59,7 @@ No account and no server: your transactions never leave the phone. Every importe
 <td width="50%" valign="top">
 
 ### 🔎 [ReconForge](https://github.com/JoseGlezHerrera/reconforge)
-**Open source, MIT** · [demo in my portfolio](https://jose-glez.vercel.app)
+**Open source, MIT** · [demo in my portfolio](https://jose-glez.vercel.app/?lang=en)
 
 Passive security assessment of a domain or IP. Six modules run in parallel (subdomains, DNS, TLS, HTTP headers, WHOIS and IP reputation) and produce an A–F grade and a PDF report.
 
